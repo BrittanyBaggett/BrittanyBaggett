@@ -6,6 +6,7 @@ Cybersecurity professional with hands-on experience in network and endpoint secu
 ## ⚡ Cybersecurity Projects:
 **Security Monitoring & Detection Engineering**
 - [Splunk Homelab](https://github.com/BrittanyBaggett/splunk-siem-homelab) -  Hands-on security monitoring lab using Splunk Enterprise to collect and analyze Windows Event Logs, develop SPL-based detection rules, and integrate custom Python file modification logs for security monitoring.
+- [Splunk PowerShell Detection Rules](https://github.com/BrittanyBaggett/Splunk-Powershell-Detection-Rules) - Home lab Splunk detection that separate malicious PowerShell use from normal admin activity.
 
 **Python**
 - [SSH Authentication Log Parser ](https://github.com/BrittanyBaggett/ssh-auth-log-parser) - Parses SSH authentication logs using regex to extract events and identify repeated authentication attempts.
